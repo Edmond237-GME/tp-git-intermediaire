@@ -1,19 +1,14 @@
 # tp-git-intermediaire
-Travaux pratiques Git et Github
+# SuperProjet Axia-Technologie
 
+## Documentation du projet
 
-Version de la branche main
+### Fonctionnalités
+* Gestion des calculs avancés
+* Historique linéaire des commits
+* Résolution automatique des conflits
 
-
-
-
-
-Correction urgente apportee sur la branche main
-Travail en cours sur les fonctionnalites futures 
-Ligne 1 de l'experience
-Ligne 2 super importante
-
-
-Mise a jour du collegue sur main
-
- Calculs en cours
+### Installation
+```bash
+git clone [https://github.com/Edmond237-GME/tp-git-intermediaire.git](https://github.com/Edmond237-GME/tp-git-intermediaire.git)
+cd tp-git-intermediaire
